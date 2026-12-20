@@ -13,6 +13,7 @@ dependencies = [
     "openai>=3.68.0",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
+    "typing>=3.10.0.0",
     "uvicorn>=0.56.0",
 ]
 
